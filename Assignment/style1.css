@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    flexbox: 20%; ;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9e9e9;
+}
+.container{
+    display: flex;
+    width: 95%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+    position: relative;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+}
+.left{
+    flex: 6;
+    display: flex;
+    flex-direction: column;
+    background-color: #FFCB05;
+    padding: 60px 70px;
+    position: relative;
+    gap: 30px;
+}
+.top-left{
+    display: flex;
+    flex-direction: column ;
+    gap: 30px;
+}
+.top-left img{
+    width: 220px;
+}
+.pokemonGenI{
+    text-transform: uppercase;
+    letter-spacing: 8px; 
+    font-size: 18px;
+    font-weight: 500; 
+}
+.pikachu{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 120px;
+    line-height: 1;
+}
+.description{
+    width: 60%;
+    font-size: 22px;
+    line-height: 1.6;
+}
+.counter{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.line{
+    width: 50px;
+    height: 3px;
+    background-color: black;
+}
+.right{
+    flex: 4;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFDD0;
+    padding: 40px;
+}
+.pikachu-image{
+    position: absolute;
+    width: 600px;
+    bottom: -10px;
+    left: -300px;
+}
+.hamburger-menu{
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.bar{
+    width: 40px;
+    height: 4px;
+    background-color: black;
+    border-radius: 10px;
+}
